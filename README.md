@@ -1,5 +1,16 @@
 # Magic Christmas Tree 🎄✨
 
+## To Shuting Lin
+
+[打开圣诞树](https://mofd1934-crypto.github.io/ChristmasTree/)
+
+打开网页即可看到 8 张纪念照片。张手散开，捏合抓取并放大。照片按原始比例显示，画面光晕会避开照片正面。右下角音符控制循环音乐。
+
+后续可在 `photos/` 中增删图片，并同步编辑 `index.html` 的 `PHOTO_FILES` 清单。背景音乐位于 `music/bgm.mp3`。Three.js、MediaPipe、WASM 和手势模型位于 `vendor/`，随项目发布。
+
+音乐为 Kevin MacLeod 的 [Jingle Bells (Calm)](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100188)，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。原录音重命名为 `bgm.mp3`。
+
+
 一个基于 WebGL (Three.js) 和计算机视觉 (MediaPipe) 的交互式 3D 圣诞树体验。
 
 
@@ -11,8 +22,8 @@
     * ✊ **握拳 (Fist)**: 将星云粒子聚合成一棵旋转的圣诞树。
     * 🖐 **张手 (Open Palm)**: 粒子炸开成宇宙星云状态。
     * 👋 **挥动 (Wave)**: 在星云状态下，像拨动地球仪一样旋转视角（带有物理惯性）。
-    * 👌 **捏合 (Pinch)**: 智能抓取并放大查看上传的照片。
-* **回忆画廊**: 支持上传本地照片，照片会自动挂载在树上或漂浮在星云中。
+    * 👌 **捏合 (Pinch)**: 智能抓取并放大查看纪念照片。
+* **回忆画廊**: 预设照片和访客临时添加的照片都可以挂载在树上或漂浮在星云中。
 
 ## 🚀 快速开始 (How to Run)
 
@@ -24,7 +35,9 @@
 <img width="2402" height="1350" alt="image" src="https://github.com/user-attachments/assets/ccac4efd-803f-4c47-8e67-9b4e0ed3a2ed" />
 <img width="2864" height="1536" alt="image" src="https://github.com/user-attachments/assets/ed5de940-02b5-45c7-99b7-5af57e63c617" />
 
-方法 2: 直接本地双击html文件打开
+### 方法 2：本地 HTTP 预览
+
+在项目目录运行 `python -m http.server 8000 --bind 127.0.0.1`，然后打开 [localhost:8000](http://localhost:8000/)。ES 模块及手势模型通过网页地址加载。
 
 ## 🛠️ 技术栈 (Tech Stack)
 - Three.js (r160): 核心 3D 渲染引擎。
